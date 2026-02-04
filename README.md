@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://www.kaggle.com/code/hassanjameelahmed/retail-sales-insights-trends-buyer-analysis" target="_blank">
+    <img src="Trends_Patterns_and_Customer_Behavior.png" alt="Store Sales EDA" width="500">
+  </a>
+</p>
+
 [app.md](https://github.com/user-attachments/files/25065315/app.md)
 # 🛒 Store Sales EDA: Trends & Customer Insights
 
